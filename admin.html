@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Admin Dashboard</h2>
+
+  <h3>All Parking Slots</h3>
+
+  <div id="adminSlots"></div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+// LOAD DATA FOR ADMIN
+function loadAdminData() {
+
+  let slots = JSON.parse(localStorage.getItem("slots")) || [];
+
+  let html = "";
+
+  slots.forEach(s => {
+    html += `
+      <div style="margin:10px;padding:10px;border:1px solid #ccc;">
+        <b>Slot ${s.id}</b><br>
+        Status: ${s.booked ? "Booked" : "Available"}<br>
+        User: ${s.name || "-"}<br>
+        Time: ${s.time || "-"}<br>
+        Departed: ${s.departedTime || "-"}
+      </div>
+    `;
+  });
+
+  document.getElementById("adminSlots").innerHTML = html;
+}
+
+// AUTO LOAD
+window.onload = loadAdminData;
+</script>
+
+</body>
+</html>

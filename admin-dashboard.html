@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🧑‍💻 Admin Dashboard</h2>
+
+<div id="adminData"></div>
+
+<script>
+function loadAdmin() {
+  let slots = JSON.parse(localStorage.getItem("slots")) || [];
+
+  let html = "<h3>All Bookings</h3>";
+
+  slots.forEach(s => {
+    if (s.booked) {
+      html += `
+        <div class="slot booked">
+          Slot ${s.id} <br>
+          User: ${s.bookedBy} <br>
+          Time: ${s.bookedTime} <br>
+          Departed: ${s.departedTime || "Not yet"}
+        </div>
+      `;
+    }
+  });
+
+  document.getElementById("adminData").innerHTML = html;
+}
+
+window.onload = loadAdmin;
+</script>
+
+</body>
+</html>

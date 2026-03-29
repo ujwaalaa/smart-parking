@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Register</h2>
+
+  <input id="name" placeholder="Name">
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <input id="dob" type="date">
+
+  <select id="role">
+    <option value="customer">Customer</option>
+    <option value="owner">Parking Owner</option>
+  </select>
+
+  <div id="ownerFields" style="display:none;">
+    <input id="placeType" placeholder="Place Type (mall/hospital)">
+    <input id="totalSlots" type="number" placeholder="Number of slots">
+    <input id="vehicleTypes" placeholder="Vehicle types (bike,car)">
+  </div>
+
+  <button onclick="register()">Register</button>
+</div>
+
+<script>
+document.getElementById("role").onchange = function() {
+  document.getElementById("ownerFields").style.display =
+    this.value === "owner" ? "block" : "none";
+};
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

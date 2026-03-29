@@ -1,0 +1,95 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  text-align: center;
+  color: white;
+}
+
+.container {
+  background: rgba(255,255,255,0.9);
+  color: black;
+  padding: 25px;
+  margin: 100px auto;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: orange;
+  border: none;
+  padding: 10px;
+  width: 250px;             
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  margin: 10px auto;         
+  display: block;
+}
+.small-btn {
+  background: #555;
+  padding: 6px;
+  font-size: 12px;
+}
+
+.cards div {
+  background: white;
+  color: black;
+  padding: 20px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+.slot {
+  background: white;
+  color: black;
+  padding: 20px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.booked {
+  background: red;
+  color: white;
+}
+.small-btn {
+  background: #555;
+  padding: 6px;
+  font-size: 12px;
+}.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+.slot {
+  background: white;
+  color: black;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.booked {
+  background: red;
+  color: white;
+}
